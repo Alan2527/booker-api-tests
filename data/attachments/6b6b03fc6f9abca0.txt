@@ -1,0 +1,8 @@
+DELETE /booking/2332
+Status: 201
+
+--- Request ---
+(sin body)
+
+--- Response ---
+Created

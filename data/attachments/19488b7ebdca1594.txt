@@ -1,8 +1,0 @@
-DELETE /booking/3529
-Status: 403
-
---- Request ---
-(sin body)
-
---- Response ---
-Forbidden
