@@ -1,0 +1,8 @@
+DELETE /booking/4168
+Status: 403
+
+--- Request ---
+(sin body)
+
+--- Response ---
+Forbidden
